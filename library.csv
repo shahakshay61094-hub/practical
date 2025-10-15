@@ -1,0 +1,21 @@
+Transaction ID,Date (YYYY-MM-DD),User ID,Book Title,Genre,Borrowing Duration (Days)
+TID001,2025-09-01,U001,The Great Gatsby,Classic,14
+TID002,2025-09-01,U002,Dune,Science Fiction,21
+TID003,2025-09-02,U003,The Silent Patient,Thriller,7
+TID004,2025-09-02,U001,To Kill a Mockingbird,Classic,14
+TID005,2025-09-03,U004,Educated: A Memoir,Biography,28
+TID006,2025-09-03,U002,Project Hail Mary,Science Fiction,21
+TID007,2025-09-04,U005,Where the Crawdads Sing,Mystery,14
+TID008,2025-09-04,U003,The Da Vinci Code,Thriller,7
+TID009,2025-09-05,U006,Sapiens: A Brief History of Humankind,History,28
+TID010,2025-09-05,U004,Circe,Fantasy,21
+TID011,2025-09-06,U007,The Secret History,Dark Academia,21
+TID012,2025-09-06,U008,Gone Girl,Thriller,14
+TID013,2025-09-07,U001,Pride and Prejudice,Classic,14
+TID014,2025-09-07,U009,The Martian,Science Fiction,21
+TID015,2025-09-08,U010,Becoming,Biography,28
+TID016,2025-09-08,U005,The Girl with the Dragon Tattoo,Mystery,14
+TID017,2025-09-09,U002,A Game of Thrones,Fantasy,28
+TID018,2025-09-09,U007,Freakonomics,Economics,7
+TID019,2025-09-10,U006,Atomic Habits,Self-Help,28
+TID020,2025-09-10,U008,Little Fires Everywhere,Contemporary Fiction,14
